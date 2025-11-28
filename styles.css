@@ -1,0 +1,185 @@
+.nav{
+    display: flex;
+    gap: 70px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    z-index: 1000;
+    width: 100%;
+}
+.gl{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    background-color: #f7f7fb;
+    width: 130px;
+    padding: 10px;
+    height: 10px;
+    border-radius: 30px;
+}
+button{
+    width: 80px;
+    border-radius: 20px;
+    padding: 5px;
+}
+.com{
+    position: relative;
+}
+.line{
+    width: 50px;
+    height: 5px;
+    background-color: purple;
+    margin-top: -30px;
+    margin-left: -20px;
+ }
+.com_card{
+    position: absolute;
+    background-color: blue;
+    display: none;
+    width: 140px;
+    padding: 20px;
+    border-radius: 20px;
+}
+.com:hover .com_card{
+    display: block;
+}
+
+.dev{
+    position: relative;
+    
+}
+
+.dev1{
+     position:absolute;
+     width: 50px;
+    height: 5px;
+    background-color: purple;
+    margin-top: -15px;
+    position: absolute;
+    display: none;
+    
+}
+
+.dev:hover .dev1{
+    display: block;
+}
+
+.imp1{
+    position:absolute;
+     width: 50px;
+    height: 5px;
+    background-color: purple;
+    margin-top: -15px;
+    display: none
+}
+
+.imp{
+    position: relative;
+}
+
+.imp:hover .imp1{
+    display: block;
+}
+
+.new1{
+  position: absolute;
+  padding:20px;
+  background-color:blue;
+  border-radius: 30px; 
+  height: 100px;
+  width: 150px;
+  display: none;  
+}
+
+.new{
+    position: relative;
+}
+
+.new:hover .new1{
+    display: block;
+}
+
+.hero1{
+    display: flex;
+}
+
+
+.text-overlay{
+    position: absolute;
+    bottom: 10%;
+}
+
+
+.img-contanier{
+    position: relative;
+}
+
+.hero12{
+   margin-left: 150px;
+   margin-top: -740px; 
+}
+
+.moni{
+    display: flex;
+    gap: 30px;
+}
+
+.abt{
+    padding:15px ;
+    background-color: #8800f3;
+    border-radius: 40px;
+    height: 28px;
+}
+
+.abt1{
+    margin-top: -11.5px;
+}
+
+.for{
+   padding: 15px;
+   background-color: #8800f3;
+   border-radius: 40px;
+   height: 28px; 
+}
+
+.for1{
+    margin-top: -11px;
+}
+
+.mani{
+    margin-left: 200px;
+    margin-top: -600px;
+}
+
+.buss{
+    margin-left: -1300px;
+    margin-top: 70px;
+    display: flex;
+    gap: 20px;
+}
+
+.images{
+    margin-top: 73px;
+}
+
+.ban{
+    background-color: purple;
+    height: 150px;
+}
+
+.ban1{
+    margin-left: 20%;
+}
+
+ @media screen and (max-width:640px) {
+    .nav{
+    display: flex;
+    gap: 70px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    z-index: 1000;
+    width: 100%;
+}
+    
+ }

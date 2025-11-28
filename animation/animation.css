@@ -1,0 +1,85 @@
+.body{
+    overflow: hidden;
+}
+
+.box{
+    background-color: red;
+    width: 100px;
+    height: 100px;
+    animation: color 3s infinite alternate;
+    margin-left: 700px;
+    position: relative;
+    
+}
+
+@keyframes color{
+    0%{background-color: red;  left: 0px; transform: rotate(0deg); top: 0px;}
+    50%{background-color: black; left: 250px; transform: rotate(360deg); top: 250px;}
+    100%{background-color: blue; left: 500px; transform: rotate(0deg); top: 0px;}
+}
+
+
+.box:hover{
+     animation-play-state:paused ;
+}
+
+.first{
+    font-size: 50px;
+    font-style: oblique;
+    text-align: center;
+    animation: fadin 3s ease-in-out infinite;
+    opacity: 0;
+    
+}
+
+@keyframes fadin{
+    from{opacity: 0; transform: translateY(200px) ;}
+    to{opacity: 1; transform: translateY(0);}
+}
+
+.container{
+  position: absolute;
+  width: max-content;
+  margin: auto;
+  display: flex;
+  gap: 30px;
+  animation: scroll 10s linear  infinite;
+
+}
+.name{
+    width: 50px;
+    height: 50px;
+}
+/* .com{
+    background-color: red;
+    width: 700px;
+    height: 700px; */
+}
+.cube1:nth-child(1){
+   background-color: aqua; 
+}
+
+.name:nth-child(2){
+    background-color: blueviolet; 
+}
+
+.name:nth-child(3){
+    background-color: black;
+}
+
+.name:nth-child(4){
+    background-color: orange;
+}
+
+.name:nth-child(5){
+    background-color: blue;
+}
+
+.name:nth-child(6){
+    background-color: green;
+}
+
+@keyframes scroll{
+    0%{left:100%;}
+    100%{left: -900px;}
+}

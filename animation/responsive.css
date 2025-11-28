@@ -1,0 +1,15 @@
+body{
+    background-color: blue;
+}
+
+@media (max-width:768px) {
+    body{
+        background-color: rgb(9, 255, 0);
+    }
+}
+
+@media(max-width:640px) {
+    body{
+        background-color: red;
+    }
+}
